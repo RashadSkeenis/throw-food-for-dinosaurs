@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "f4ffda2b56758cec",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c0a64263a3f2a8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0393d92d090f6d40",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "TFFD Vault/assets/references/zones/10 Glaciers.png"
+              },
+              "icon": "lucide-image",
+              "title": "10 Glaciers"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a86f557f9a5a0f5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "df7771b09d3d4b31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "26e7f825c02775ef",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "69502784b50754c6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "75e812fb73b24c40",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0b86737a24070727",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ff7144747bdf2a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b3c8e2c88e08fe4a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "dfdd339d0be32d4f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3df0535dfd6a184a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "67e18e34a53a980d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "37df1c09fb9ce131",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0393d92d090f6d40",
+  "lastOpenFiles": [
+    "TFFD Vault/assets/references/zones/11 Crystal Caves.png",
+    "TFFD Vault/assets/references/zones/09 Ocean.png",
+    "TFFD Vault/assets/references/zones/07 Swamp.png",
+    "TFFD Vault/assets/references/zones/02 Jagged Cliffs.png",
+    "TFFD Vault/assets/references/zones/01 Plains.png",
+    "TFFD Vault/assets/references/food/v3 T-bone Steak + Pizza slice (with Orange).jpg",
+    "TFFD Vault/assets/references/food/v3 blocky + shaped details - foods 1-6.jpg",
+    "TFFD Vault/assets/references/food/TFFA style - foods 1-7 next to Baby T-Rex.jpg",
+    "TFFD Vault/assets/references/food/TFFA style - foods 3-10.jpg",
+    "TFFD Vault/assets/references/food/In game - Orange landed.jpg",
+    "TFFD Vault/assets/references/food/03 Baguette grooves (close).jpg",
+    "TFFD Vault/00 Home.md",
+    "TFFD Vault/02 Design/Content/Zones.md",
+    "TFFD Vault/02 Design/Core/Catch Reveal.md",
+    "TFFD Vault/02 Design/Economy/Income.md",
+    "TFFD Vault/02 Design/Economy/Monetization.md",
+    "TFFD Vault/02 Design/Growth/Avoid.md",
+    "TFFD Vault/02 Design/Growth/Launch Plan.md",
+    "TFFD Vault/04 TFFA Research/TFFA Lessons for TFFD.md",
+    "TFFD Vault/03 Tech/Skill Map.md",
+    "TFFD Vault/03 Tech/Useful GitHub Resources.md",
+    "TFFD Vault/01 Project/Bugs.md",
+    "TFFD Vault/assets/bugs",
+    "TFFD Vault/02 Design/Content/Food.md",
+    "TFFD Vault/assets/references/food",
+    "TFFD Vault/assets/references/ui",
+    "TFFD Vault/02 Design/Content/Old Zone Ideas.md",
+    "TFFD Vault/02 Design/Core/Controls.md",
+    "TFFD Vault/03 Tech/Workflow and Tools.md",
+    "TFFD Vault/01 Project/Schedule.md",
+    "TFFD Vault/01 Project/Pick Up Here Next Session.md",
+    "TFFD Vault/01 Project/Key Decisions.md"
+  ]
+}

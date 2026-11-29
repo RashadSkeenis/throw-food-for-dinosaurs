@@ -1,0 +1,12 @@
+# Project place file
+/Roblox Game.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Obsidian workspace state
+.obsidian/workspace*.json
+

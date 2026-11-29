@@ -1,0 +1,100 @@
+{
+  "collapse-filter": false,
+  "search": "-path:assets",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"TFFD Vault/00 Home\"",
+      "color": {
+        "a": 1,
+        "rgb": 16765498
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/01 Project\"",
+      "color": {
+        "a": 1,
+        "rgb": 16743002
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Core\"",
+      "color": {
+        "a": 1,
+        "rgb": 5952255
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Content\"",
+      "color": {
+        "a": 1,
+        "rgb": 8177744
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Base\"",
+      "color": {
+        "a": 1,
+        "rgb": 13208304
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Economy\"",
+      "color": {
+        "a": 1,
+        "rgb": 15776836
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/UI\"",
+      "color": {
+        "a": 1,
+        "rgb": 16749987
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Look\"",
+      "color": {
+        "a": 1,
+        "rgb": 14711342
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/02 Design/Growth\"",
+      "color": {
+        "a": 1,
+        "rgb": 4046202
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/03 Tech\"",
+      "color": {
+        "a": 1,
+        "rgb": 10526880
+      }
+    },
+    {
+      "query": "path:\"TFFD Vault/04 TFFA Research\"",
+      "color": {
+        "a": 1,
+        "rgb": 10124031
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 220,
+  "scale": 0.6372987299011718,
+  "close": false
+}

@@ -1,0 +1,3 @@
+# Selene (Luau linter) settings for Throw Food For Dinosaurs
+# "roblox" makes Selene know game, workspace, Instance, task, etc.
+std = "roblox"
