@@ -11,12 +11,10 @@
             "id": "0393d92d090f6d40",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "TFFD Vault/assets/references/zones/10 Glaciers.png"
-              },
-              "icon": "lucide-image",
-              "title": "10 Glaciers"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -185,6 +183,9 @@
   },
   "active": "0393d92d090f6d40",
   "lastOpenFiles": [
+    "TFFD Vault/02 Design/UI/UI References.md",
+    "TFFD Vault/00 Home.md",
+    "TFFD Vault/assets/references/zones/10 Glaciers.png",
     "TFFD Vault/assets/references/zones/11 Crystal Caves.png",
     "TFFD Vault/assets/references/zones/09 Ocean.png",
     "TFFD Vault/assets/references/zones/07 Swamp.png",
@@ -194,9 +195,6 @@
     "TFFD Vault/assets/references/food/v3 blocky + shaped details - foods 1-6.jpg",
     "TFFD Vault/assets/references/food/TFFA style - foods 1-7 next to Baby T-Rex.jpg",
     "TFFD Vault/assets/references/food/TFFA style - foods 3-10.jpg",
-    "TFFD Vault/assets/references/food/In game - Orange landed.jpg",
-    "TFFD Vault/assets/references/food/03 Baguette grooves (close).jpg",
-    "TFFD Vault/00 Home.md",
     "TFFD Vault/02 Design/Content/Zones.md",
     "TFFD Vault/02 Design/Core/Catch Reveal.md",
     "TFFD Vault/02 Design/Economy/Income.md",

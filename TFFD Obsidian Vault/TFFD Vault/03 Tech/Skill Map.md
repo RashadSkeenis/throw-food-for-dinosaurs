@@ -5,6 +5,26 @@ tags: [tech, workflow, skills]
 Claude Code: **read this at the start of every task**, pick the rows that match, and load those skills before starting. Say in one line which skills you're using.
 Order of authority: `CLAUDE.md` → `tffd-studio-workflow` → vault notes → public skills.
 
+## How Claude picks tools (explained to the user Nov 28)
+No manual picking needed. Three layers:
+1. **Claude chooses** — every skill has a one-line description; Claude reads them and opens the ones that fit the job.
+2. **This map** — `CLAUDE.md` makes Claude open this note before every task, so the right tools are used every time.
+3. **Hooks** — automatic rules that run no matter what (e.g. tidy + check every edited script). None set up yet; the StyLua/Selene hook is recommended (ask the user).
+
+What's what: **connectors** = Claude's hands in other programs (Studio, Blender, GitHub) · **skills** = instruction booklets for a kind of job · **plugins** = boxes that carry skills (installed once in Settings → Plugins) · **`CLAUDE.md` + vault** = the boss's rules, always first.
+How to check: a **Skill** step appears in the chat with the skill's name; connector steps show the program's name.
+
+### Installed (Nov 28)
+| Plugin / connector | Use it for |
+|---|---|
+| **Tffd studio workflow** (ours) | Every task |
+| **Ponytail** (ours, from github.com/DietrichGebert/ponytail) | Code changes: smallest change that works, plain-words explanations. `/ponytail` on, "stop ponytail" off. `/ponytail-review` after a change, `/ponytail-audit` before launch. |
+| **Superpowers** | Planning a new feature (brainstorming, writing-plans), bug fixing (systematic-debugging), checking work before saying done (verification-before-completion) |
+| **skill-creator** | Making our skills (`dino-models`, `map-props`, `balance-check`) |
+| **deep-research** | Looking something up properly (Roblox APIs, TFFA research) |
+| Connectors: **blender** (Local dev), **Roblox_Studio**, **GitHub** | Blender models · Studio playtests · backups |
+Removed Nov 28: Higgsfield, animation-studio, Blender desktop extension (duplicate), Design, claude-code-setup. Figma back on for the UI day (Mon Dec 14). Settings → Plugins "No plugins in this project" is normal (installed for the whole account).
+
 ## Always
 | Situation | Use |
 |---|---|
