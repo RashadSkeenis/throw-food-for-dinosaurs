@@ -9,7 +9,7 @@ Order of authority: `CLAUDE.md` → `tffd-studio-workflow` → vault notes → p
 No manual picking needed. Three layers:
 1. **Claude chooses** — every skill has a one-line description; Claude reads them and opens the ones that fit the job.
 2. **This map** — `CLAUDE.md` makes Claude open this note before every task, so the right tools are used every time.
-3. **Hooks** — automatic rules that run no matter what (e.g. tidy + check every edited script). None set up yet; the StyLua/Selene hook is recommended (ask the user).
+3. **Hooks** — automatic rules that run no matter what (e.g. tidy + check every edited script). ✅ **Tidy-and-check hook added Nov 28** (user said yes): after every Edit/Write of a `.lua`/`.luau` file in `src/`, StyLua tidies it and Selene checks it; Selene errors are sent straight back to Claude to fix. Files: `.claude/settings.json` + `.claude/hooks/lua-check.ps1` (Aftman tool name is `StyLua`, capital S/L). Tested on a broken and a good script. Starts working in new sessions.
 
 What's what: **connectors** = Claude's hands in other programs (Studio, Blender, GitHub) · **skills** = instruction booklets for a kind of job · **plugins** = boxes that carry skills (installed once in Settings → Plugins) · **`CLAUDE.md` + vault** = the boss's rules, always first.
 How to check: a **Skill** step appears in the chat with the skill's name; connector steps show the program's name.

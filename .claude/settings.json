@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\17457\\Documents\\Roblox Game\\.claude\\hooks\\lua-check.ps1\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
